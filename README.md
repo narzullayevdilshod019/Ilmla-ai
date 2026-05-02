@@ -1,0 +1,2 @@
+# Ilmla-ai
+Ai yordamchi
